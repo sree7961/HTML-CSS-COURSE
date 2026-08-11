@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .flex{
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 50px;
+    }
+    .flex-200{
+        background-color: lightblue;
+        width: 200px;
+ 
+    }
+    .flex-75{
+        background-color: rgb(230, 173, 174);
+        width: 57px;
+    }
+    .flex-item{
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 50px;
+    }
+    .flex-item1{
+        background-color: lightblue;
+        width: 50px;
+ 
+    }
+    .flex-item2{
+        background-color: rgb(207, 141, 142);
+        flex: 1;
+    }
+    .flex-item3{
+        background-color: lightblue;
+        width: 50px;
+ 
+    }
+    .flex-item4{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-bottom: 50PX;
+    }
+    .flex-item6{
+        background-color: lightblue;
+    }
+    .flex-item8{
+        display: flex;
+        height: 50px;
+        border-color: gray;
+        border-style: solid;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        border-width: 1px;
+        margin-bottom: 50px;
+    }
+    div {
+  font-family: Arial;
+}
+
+.container {
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(200, 200, 200);
+  width: 300px;
+  border-radius: 6px;
+  margin: 50px;
+}
+
+.flexbox {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.notifications {
+  background-color: rgb(49, 109, 245);
+  color: white;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+div {
+  font-family: Arial;
+}
+
+.header {
+  background-color: rgb(120, 82, 178);
+  color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 15px;
+  padding-right: 15px;
+  width: 800px;
+  margin-bottom: 50px;
+}
+
+.home-link {
+  font-weight: bold;
+
+}
+
+.text-box {
+  width: 500px;
+  border: none;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  height: 30px;
+  border-radius: 15px;
+  padding-left: 20px;
+}
+
+button {
+  background-color: rgb(120, 82, 178);
+  color: white;
+  font-size: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: white;
+  border-radius: 2px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+
+</style>
+<body>
+    <div class="flex">
+        <div class="flex-200 ">200px</div>
+    <div class="flex-75">75px</div>
+    </div>
+    
+    <div class="flex-item">
+        <div class="flex-item1">item1</div>
+    <div class="flex-item2">item2</div>
+    <div class="flex-item3">item3</div>
+    </div>
+     <div class="flex-item4">
+        <div class="flex-item6">item1</div>
+    <div class="flex-item6">item2</div>
+    <div class="flex-item6">item3</div>
+    <div class="flex-item6">item4</div>
+    </div>
+        <div class="flex-item8">
+        <div class="flex-item6">item1</div>
+    <div class="flex-item6">item2</div>
+    </div>
+     <div class="container">
+      <div class="flexbox">
+        <div>Home</div>
+        <div class="notifications">14</div>
+      </div>
+      <div class="flexbox">
+        <div>Notifications</div>
+        <div class="notifications">3</div>
+      </div>
+      <div class="flexbox">
+        <div>Messages</div>
+        <div class="notifications">5</div>
+      </div>
+    </div>
+    <div class="header">
+      <div class="home-link">Home</div>
+      <input class="text-box" placeholder="Search">
+      <button>Download</button>
+    </div>
+        
+
+</body>
+</html>

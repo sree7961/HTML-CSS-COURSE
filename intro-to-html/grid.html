@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .grid{
+        display: grid;
+        grid-template-columns: 200px 75px;
+    }
+    .lightpink{
+        background-color: lightpink;
+    }
+    .lightblue{
+        background-color: lightblue;
+    }
+    .grid1{
+        display: grid;
+        grid-template-columns: 50px 1fr 75px;
+        margin-top: 30px;
+    }
+    .grid2{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr ;
+        margin-top: 30px;
+        column-gap: 20px;
+        row-gap: 10px;
+    }
+</style>
+<body>
+    <div class="grid">
+        <div class="lightpink">200px</div>
+        <div class="lightblue">75px</div>   
+    </div>
+    <div class="grid1">
+        <div class="lightpink">col1</div>
+        <div class="lightblue"> col2</div>
+        <div class="lightpink"> col3</div>
+    </div>
+    <div class="grid2">
+        <div class="lightpink">col1</div>
+        <div class="lightpink"> col2</div>
+        <div class="lightpink"> col3</div>
+        <div class="lightpink">col4</div>
+        <div class="lightpink"> col5</div>
+        <div class="lightpink"> col6</div>
+         <div class="lightpink"> col7</div>
+        <div class="lightpink"> col8</div>
+    </div>
+</body>
+</html>
